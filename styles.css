@@ -1,0 +1,17 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 5em;
+  gap: 1rem;
+  font-family: sans-serif;
+  height: 100dvh;
+  background-color: #4dc1b4;
+  color: white;
+}
